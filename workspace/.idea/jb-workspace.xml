@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WorkspaceSettings">
+    <project name="large-file-upload" path="$PROJECT_DIR$/../services/large-file-upload" />
+    <project name="spark-wordcount" path="$PROJECT_DIR$/../services/spark-wordcount" />
+    <option name="workspace" value="true" />
+  </component>
+</project>
