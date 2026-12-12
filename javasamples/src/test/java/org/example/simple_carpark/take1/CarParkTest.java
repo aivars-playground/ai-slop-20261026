@@ -40,4 +40,34 @@ class CarParkTest {
                     .containsOnlyNulls();
         }
     }
+
+    @Nested
+    class ParkingCarValidationTests {
+        @Test
+        void rejectsNullCar() {
+            assertThatThrownBy(() -> carPark.park(null))
+                    .isInstanceOf(NullPointerException.class)   // type
+                    .hasMessage("car must not be null");
+        }
+    }
+
+    @Nested
+    class UnparkingCarValidationTests {
+        @Test
+        void rejectsNullCar() {
+            assertThatThrownBy(() -> carPark.unpark(null))
+                    .isInstanceOf(NullPointerException.class)   // type
+                    .hasMessage("car must not be null");
+        }
+    }
+
+    @Nested
+    class CarparkInteractionTests {
+        @Test
+        void rejectsNullCar() {
+            assertThatThrownBy(() -> carPark.park(null))
+                    .isInstanceOf(NullPointerException.class)   // type
+                    .hasMessage("car must not be null");
+        }
+    }
 }
