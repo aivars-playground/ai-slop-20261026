@@ -1,9 +1,141 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="ProjectId" id="3NF0PSVpipgOBBKzzj035pq8vJT" />
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;last_opened_file_path&quot;: &quot;/home/dev/Projects/ai-slop-20261026&quot;
-  }
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b3cd03e6-4a72-4f57-8307-fe6f9a8d97e4" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/warehouse_reservation/readme.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/warehouse_reservation/take1/Stock.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+        <option value="Interface" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000000010174752" />
+      <entry key="S10" value="1.0000556453157956" />
+      <entry key="S30" value="1.0912813883047687" />
+      <entry key="S60" value="1.6788833139783366" />
+      <entry key="M2" value="3.099326271500334" />
+      <entry key="M5" value="6.0912164764984045" />
+      <entry key="M10" value="9.778506140575463" />
+      <entry key="M15" value="13.672958455254921" />
+      <entry key="M30" value="28.827870404046905" />
+      <entry key="H1" value="57.014621139858136" />
+      <entry key="H2" value="88.02086927792426" />
+      <entry key="H4" value="111.8137609016914" />
+      <entry key="D1" value="137.92855199702532" />
+      <entry key="W1" value="143.11342555498445" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="8.955471922528932E-184" />
+      <entry key="S5" value="6.03719759886976E-74" />
+      <entry key="S10" value="2.457070938930901E-37" />
+      <entry key="S30" value="6.265111549674538E-13" />
+      <entry key="S60" value="8.102360354894859E-7" />
+      <entry key="M2" value="0.001083625093530808" />
+      <entry key="M5" value="0.10992830470652927" />
+      <entry key="M10" value="0.5935904093628526" />
+      <entry key="M15" value="1.246934128499797" />
+      <entry key="M30" value="4.2266105019891675" />
+      <entry key="H1" value="10.448722447243995" />
+      <entry key="H2" value="17.643960804338892" />
+      <entry key="H4" value="23.281142767744686" />
+      <entry key="D1" value="29.537664966250926" />
+      <entry key="W1" value="30.786307328760618" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="6.067949352093983E-11" />
+      <entry key="MS500" value="0.009049162548395653" />
+      <entry key="S2" value="0.30842679245237414" />
+      <entry key="S5" value="0.6246846574087057" />
+      <entry key="S10" value="0.7904224227383553" />
+      <entry key="S30" value="1.0141593464128371" />
+      <entry key="S60" value="1.6343840075259157" />
+      <entry key="M2" value="3.07188657969704" />
+      <entry key="M5" value="6.183136827053627" />
+      <entry key="M10" value="10.355709673266638" />
+      <entry key="M15" value="14.901827906604288" />
+      <entry key="M30" value="33.02695993409544" />
+      <entry key="H1" value="67.42929704874861" />
+      <entry key="H2" value="105.63597832586701" />
+      <entry key="H4" value="135.07584762968892" />
+      <entry key="D1" value="167.46218645696095" />
+      <entry key="W1" value="173.8991327757598" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6,
+  &quot;fromUser&quot;: false
 }</component>
+  <component name="ProjectId" id="3NF0PSVpipgOBBKzzj035pq8vJT" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/dev/Projects/ai-slop-20261026/javasamples",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/main/java/org/example/warehouse_reservation" />
+    </key>
+    <key name="ExtractSuperBase.RECENT_KEYS">
+      <recent name="org.example.warehouse_reservation.take1" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b3cd03e6-4a72-4f57-8307-fe6f9a8d97e4" name="Changes" comment="" />
+      <created>1796970964642</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796970964642</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
 </project>
