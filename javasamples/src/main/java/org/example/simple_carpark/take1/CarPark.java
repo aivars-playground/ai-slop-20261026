@@ -20,6 +20,10 @@ public class CarPark {
         OptionalInt firstFreeSpot = OptionalInt.empty();
         for (int i = 0; i < parkingSpots.length; i++) {
             if (parkingSpots[i] == car) throw new IllegalStateException("car already parked");
+            if (parkingSpots[i] == null && firstFreeSpot.isEmpty()) {
+                firstFreeSpot = OptionalInt.of(i);
+                parkingSpots[i] = car;
+            }
         }
         return firstFreeSpot;
     }
@@ -27,7 +31,10 @@ public class CarPark {
     public Car unpark(Car car) {
         Objects.requireNonNull(car, "car must not be null");
         for (int i = 0; i < parkingSpots.length; i++) {
-            if (parkingSpots[i] == car) return parkingSpots[i];
+            if (parkingSpots[i] == car) {
+                parkingSpots[i] = null;
+                return car;
+            }
         }
         throw new IllegalStateException("car does not have any parking spot");
     }
