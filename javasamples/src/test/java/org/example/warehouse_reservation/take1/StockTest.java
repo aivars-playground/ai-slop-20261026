@@ -7,6 +7,7 @@ import org.junit.jupiter.api.Test;
 
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 import static org.assertj.core.api.AssertionsForClassTypes.assertThatCode;
+import static org.assertj.core.api.AssertionsForInterfaceTypes.assertThat;
 
 class StockTest {
 
@@ -72,6 +73,59 @@ class StockTest {
             assertThatThrownBy(() -> sut.reserve("B",-1))
                     .isInstanceOf(IllegalArgumentException.class)   // type
                     .hasMessage("quantity must be positive");
+        }
+    }
+
+    @Nested
+    @DisplayName("Reserve - basic functionality")
+    class Reserve_BasicFunctionalityTests {
+
+        @Test
+        void succeedsWhenWithinLimit() {
+            assertThat(sut.reserve("r1", 1)).isTrue();
+        }
+
+        @Test
+        void succeedsWhenExactlyAtLimit() {
+            assertThat(sut.reserve("r1", 10)).isTrue();
+        }
+
+        @Test
+        void failsWhenExceedingLimit() {
+            assertThat(sut.reserve("r1", 101)).isFalse();
+        }
+
+        @Test
+        void multipleReservationsSumToLimit() {
+            assertThat(sut.reserve("r1", 1)).isTrue();
+            assertThat(sut.reserve("r2", 2)).isTrue();
+            assertThat(sut.reserve("r3", 7)).isTrue();
+            assertThat(sut.reserve("r4", 1)).isFalse();
+        }
+
+        @Test
+        void failedReservationDoesNotConsumeStock() {
+            assertThat(sut.reserve("r1", 11)).isFalse();
+            assertThat(sut.reserve("r2", 10)).isTrue();
+        }
+    }
+
+    @Nested
+    @DisplayName("Reserve - idempotency")
+    class Reserve_IdempotencyTests {
+        @Test
+        void sameIdAndQuantityIsIdempotent() {
+            assertThat(sut.reserve("r1", 3)).isTrue();
+            assertThat(sut.reserve("r1", 3)).isTrue();
+            assertThat(sut.reserve("r2", 7)).isTrue();
+        }
+
+        @Test
+        void sameIdDifferentQuantityThrows() {
+            assertThat(sut.reserve("r1", 3)).isTrue();
+            assertThatThrownBy(() -> sut.reserve("r1", 4))
+                    .isInstanceOf(IllegalStateException.class)
+                    .hasMessage("cannot change quantity for confirmed reservation");
         }
     }
 }

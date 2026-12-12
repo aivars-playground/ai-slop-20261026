@@ -4,10 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b3cd03e6-4a72-4f57-8307-fe6f9a8d97e4" name="Changes" comment="java example">
-      <change afterPath="$PROJECT_DIR$/src/test/java/org/example/warehouse_reservation/take1/StockTest.java" afterDir="false" />
+    <list default="true" id="b3cd03e6-4a72-4f57-8307-fe6f9a8d97e4" name="Changes" comment="adding tests">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/org/example/warehouse_reservation/take1/StockTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/org/example/warehouse_reservation/take1/StockTest.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -28,61 +27,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.000000000002276" />
-      <entry key="S10" value="1.0000021227999527" />
-      <entry key="S30" value="1.020474771353649" />
-      <entry key="S60" value="1.2230593630024058" />
-      <entry key="M2" value="1.9969535806744094" />
-      <entry key="M5" value="5.046296119164233" />
-      <entry key="M10" value="9.727051836599784" />
-      <entry key="M15" value="13.261136524858832" />
-      <entry key="M30" value="20.437889292679806" />
-      <entry key="H1" value="35.03532322007713" />
-      <entry key="H2" value="66.04067296744809" />
-      <entry key="H4" value="104.3989323014001" />
-      <entry key="D1" value="163.50633874899026" />
-      <entry key="W1" value="177.52444041855566" />
+      <entry key="MS100" value="1.0000000000000027" />
+      <entry key="MS500" value="1.0012089748933959" />
+      <entry key="S2" value="1.1864680033533705" />
+      <entry key="S5" value="1.5108383776976844" />
+      <entry key="S10" value="1.721706029340202" />
+      <entry key="S30" value="2.0894926793520723" />
+      <entry key="S60" value="2.532427913441626" />
+      <entry key="M2" value="3.7780014497316854" />
+      <entry key="M5" value="8.008684334201572" />
+      <entry key="M10" value="13.858178170941256" />
+      <entry key="M15" value="18.499170215029192" />
+      <entry key="M30" value="28.099808834395798" />
+      <entry key="H1" value="44.13992438189511" />
+      <entry key="H2" value="75.78913169401075" />
+      <entry key="H4" value="115.52310637947207" />
+      <entry key="D1" value="178.23852092044936" />
+      <entry key="W1" value="193.32778636900034" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="5.09881626061907E-109" />
-      <entry key="S2" value="8.522349019803675E-28" />
-      <entry key="S5" value="1.7020870006833234E-11" />
-      <entry key="S10" value="5.333923550183552E-6" />
-      <entry key="S30" value="0.02711242832727979" />
-      <entry key="S60" value="0.2418100914242356" />
-      <entry key="M2" value="0.8598959271212051" />
-      <entry key="M5" value="2.64567595074686" />
-      <entry key="M10" value="5.0882886531115314" />
-      <entry key="M15" value="6.962607599935317" />
-      <entry key="M30" value="10.453158393834066" />
-      <entry key="H1" value="14.85641432341753" />
-      <entry key="H2" value="22.154488030726842" />
-      <entry key="H4" value="30.854090974104125" />
-      <entry key="D1" value="44.24968935755501" />
-      <entry key="W1" value="47.43672579689548" />
+      <entry key="MS100" value="1.312293515198527E-110" />
+      <entry key="MS500" value="1.0558596574085419E-22" />
+      <entry key="S2" value="3.2055425729113802E-6" />
+      <entry key="S5" value="0.006343964253301722" />
+      <entry key="S10" value="0.07969761641213102" />
+      <entry key="S30" value="0.48815903917732206" />
+      <entry key="S60" value="1.0362747049466037" />
+      <entry key="M2" value="1.8481924834662584" />
+      <entry key="M5" value="3.1681152405110993" />
+      <entry key="M10" value="5.102032397092336" />
+      <entry key="M15" value="6.9600306509350105" />
+      <entry key="M30" value="11.074505290849125" />
+      <entry key="H1" value="16.300547650148587" />
+      <entry key="H2" value="24.19495286979541" />
+      <entry key="H4" value="33.47117345701895" />
+      <entry key="D1" value="47.91515096483346" />
+      <entry key="W1" value="51.38538037280228" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.8705505632961241" />
-      <entry key="MS500" value="0.9726549474122855" />
-      <entry key="S2" value="0.9930924954370359" />
-      <entry key="S5" value="0.9972312513668273" />
-      <entry key="S10" value="0.9986213535250832" />
-      <entry key="S30" value="1.0457099414788968" />
-      <entry key="S60" value="1.4575495736270137" />
-      <entry key="M2" value="2.838958283020025" />
-      <entry key="M5" value="7.655803441907422" />
-      <entry key="M10" value="14.773739452970867" />
-      <entry key="M15" value="20.184863731716664" />
-      <entry key="M30" value="30.861787080194976" />
-      <entry key="H1" value="49.86831463693435" />
-      <entry key="H2" value="88.17337352380189" />
-      <entry key="H4" value="135.2355457697875" />
-      <entry key="D1" value="207.7513697301504" />
-      <entry key="W1" value="224.96044075967762" />
+      <entry key="MS100" value="9.844247633153133E-10" />
+      <entry key="MS500" value="0.016004548239681924" />
+      <entry key="S2" value="0.4742366958559254" />
+      <entry key="S5" value="1.092722524289882" />
+      <entry key="S10" value="1.5400692887261815" />
+      <entry key="S30" value="2.456295855444008" />
+      <entry key="S60" value="3.4831478996796728" />
+      <entry key="M2" value="5.549575930000521" />
+      <entry key="M5" value="11.115701053575382" />
+      <entry key="M10" value="18.909472273020214" />
+      <entry key="M15" value="25.4136186219009" />
+      <entry key="M30" value="39.139318269790884" />
+      <entry key="H1" value="60.413277409470844" />
+      <entry key="H2" value="99.96026853881081" />
+      <entry key="H4" value="148.9755973109069" />
+      <entry key="D1" value="226.1487163916872" />
+      <entry key="W1" value="244.71239457910312" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -101,6 +100,8 @@
   "keyToString": {
     "JUnit.StockTest$ConstructorTests.executor": "Run",
     "JUnit.StockTest$ConstructorTests.rejectsNonPositiveCount.executor": "Run",
+    "JUnit.StockTest$Reserve_BasicFunctionalityTests.executor": "Run",
+    "JUnit.StockTest$Reserve_IdempotencyTests.executor": "Run",
     "JUnit.StockTest$Reserve_ValidationTests.executor": "Run",
     "JUnit.StockTest$Reserve_ValidationTests.rejectsBlankRequestId.executor": "Run",
     "JUnit.StockTest$Reserve_ValidationTests.rejectsNonPositiveCountQuantity.executor": "Run",
@@ -136,8 +137,8 @@
       <recent name="org.example.warehouse_reservation.take1" />
     </key>
   </component>
-  <component name="RunManager" selected="JUnit.StockTest">
-    <configuration name="StockTest$ConstructorTests" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+  <component name="RunManager" selected="JUnit.StockTest$Reserve_IdempotencyTests">
+    <configuration name="StockTest$Reserve_BasicFunctionalityTests" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="javasamples" />
       <extension name="coverage">
         <pattern>
@@ -146,13 +147,13 @@
         </pattern>
       </extension>
       <option name="PACKAGE_NAME" value="org.example.warehouse_reservation.take1.StockTest" />
-      <option name="MAIN_CLASS_NAME" value="org.example.warehouse_reservation.take1.StockTest$ConstructorTests" />
+      <option name="MAIN_CLASS_NAME" value="org.example.warehouse_reservation.take1.StockTest$Reserve_BasicFunctionalityTests" />
       <option name="TEST_OBJECT" value="class" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="StockTest$Reserve_ValidationTests" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+    <configuration name="StockTest$Reserve_IdempotencyTests" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="javasamples" />
       <extension name="coverage">
         <pattern>
@@ -161,7 +162,7 @@
         </pattern>
       </extension>
       <option name="PACKAGE_NAME" value="org.example.warehouse_reservation.take1.StockTest" />
-      <option name="MAIN_CLASS_NAME" value="org.example.warehouse_reservation.take1.StockTest$Reserve_ValidationTests" />
+      <option name="MAIN_CLASS_NAME" value="org.example.warehouse_reservation.take1.StockTest$Reserve_IdempotencyTests" />
       <option name="TEST_OBJECT" value="class" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -216,11 +217,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="JUnit.StockTest$Reserve_IdempotencyTests" />
+        <item itemvalue="JUnit.StockTest$Reserve_BasicFunctionalityTests" />
         <item itemvalue="JUnit.StockTest" />
         <item itemvalue="JUnit.StockTest$Reserve_ValidationTests.rejectsNonPositiveCountQuantity" />
         <item itemvalue="JUnit.StockTest$Reserve_ValidationTests.rejectsBlankRequestId" />
-        <item itemvalue="JUnit.StockTest$Reserve_ValidationTests" />
-        <item itemvalue="JUnit.StockTest$ConstructorTests" />
       </list>
     </recent_temporary>
   </component>
@@ -246,6 +247,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="java example" />
-    <option name="LAST_COMMIT_MESSAGE" value="java example" />
+    <MESSAGE value="adding tests" />
+    <option name="LAST_COMMIT_MESSAGE" value="adding tests" />
   </component>
 </project>
