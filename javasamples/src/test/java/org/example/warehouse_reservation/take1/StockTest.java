@@ -5,6 +5,11 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Nested;
 import org.junit.jupiter.api.Test;
 
+import java.util.ArrayList;
+import java.util.List;
+import java.util.concurrent.*;
+import java.util.concurrent.atomic.AtomicInteger;
+
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 import static org.assertj.core.api.AssertionsForClassTypes.assertThatCode;
 import static org.assertj.core.api.AssertionsForInterfaceTypes.assertThat;
@@ -126,6 +131,44 @@ class StockTest {
             assertThatThrownBy(() -> sut.reserve("r1", 4))
                     .isInstanceOf(IllegalStateException.class)
                     .hasMessage("cannot change quantity for confirmed reservation");
+        }
+    }
+
+    @Nested
+    @DisplayName("Reserve - concurrency")
+    class Reserve_ConcurrencyTests {
+
+        @Test
+        void concurrentReservationsNeverExceedStock() throws InterruptedException, ExecutionException, TimeoutException {
+            int threads = 50;
+            int quantityPerThread = 1;
+
+            ExecutorService pool = Executors.newFixedThreadPool(threads);
+            CountDownLatch latch = new CountDownLatch(1);
+            AtomicInteger successes = new AtomicInteger();
+
+            List<Future<?>> futures = new ArrayList<>();
+            for (int i = 0; i < threads; i++) {
+                final int id = i;
+                futures.add(pool.submit(() -> {
+                    try {
+                        latch.await();
+                        if (sut.reserve("thread-" + id, quantityPerThread)) {
+                            successes.incrementAndGet();
+                        }
+                    } catch (InterruptedException ignored) {
+                        Thread.currentThread().interrupt();
+                    }
+                    return null;
+                }));
+            }
+
+            latch.countDown();
+            for (var f : futures) f.get(10, TimeUnit.SECONDS);
+            pool.shutdown();
+
+            assertThat(successes.get())
+                    .isEqualTo(10);
         }
     }
 }

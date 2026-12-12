@@ -27,61 +27,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000000000027" />
-      <entry key="MS500" value="1.0012089748933959" />
-      <entry key="S2" value="1.1864680033533705" />
-      <entry key="S5" value="1.5108383776976844" />
-      <entry key="S10" value="1.721706029340202" />
-      <entry key="S30" value="2.0894926793520723" />
-      <entry key="S60" value="2.532427913441626" />
-      <entry key="M2" value="3.7780014497316854" />
-      <entry key="M5" value="8.008684334201572" />
-      <entry key="M10" value="13.858178170941256" />
-      <entry key="M15" value="18.499170215029192" />
-      <entry key="M30" value="28.099808834395798" />
-      <entry key="H1" value="44.13992438189511" />
-      <entry key="H2" value="75.78913169401075" />
-      <entry key="H4" value="115.52310637947207" />
-      <entry key="D1" value="178.23852092044936" />
-      <entry key="W1" value="193.32778636900034" />
+      <entry key="MS100" value="2.4131247471178305E-9" />
+      <entry key="MS500" value="0.03277081687646993" />
+      <entry key="S2" value="0.7283255368769481" />
+      <entry key="S5" value="1.5888322059772089" />
+      <entry key="S10" value="2.352414859026258" />
+      <entry key="S30" value="3.2924106732588907" />
+      <entry key="S60" value="3.6307924728515983" />
+      <entry key="M2" value="4.064614919809902" />
+      <entry key="M5" value="6.75490344790156" />
+      <entry key="M10" value="12.355440762508605" />
+      <entry key="M15" value="17.37094225439243" />
+      <entry key="M30" value="28.30338339957825" />
+      <entry key="H1" value="45.45404441716225" />
+      <entry key="H2" value="77.72883606632162" />
+      <entry key="H4" value="118.41308713402356" />
+      <entry key="D1" value="183.43434450729995" />
+      <entry key="W1" value="199.2030402133246" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.312293515198527E-110" />
-      <entry key="MS500" value="1.0558596574085419E-22" />
-      <entry key="S2" value="3.2055425729113802E-6" />
-      <entry key="S5" value="0.006343964253301722" />
-      <entry key="S10" value="0.07969761641213102" />
-      <entry key="S30" value="0.48815903917732206" />
-      <entry key="S60" value="1.0362747049466037" />
-      <entry key="M2" value="1.8481924834662584" />
-      <entry key="M5" value="3.1681152405110993" />
-      <entry key="M10" value="5.102032397092336" />
-      <entry key="M15" value="6.9600306509350105" />
-      <entry key="M30" value="11.074505290849125" />
-      <entry key="H1" value="16.300547650148587" />
-      <entry key="H2" value="24.19495286979541" />
-      <entry key="H4" value="33.47117345701895" />
-      <entry key="D1" value="47.91515096483346" />
-      <entry key="W1" value="51.38538037280228" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.00000000000056" />
+      <entry key="S30" value="1.0000836618709759" />
+      <entry key="S60" value="1.010726291242788" />
+      <entry key="M2" value="1.1689713821376209" />
+      <entry key="M5" value="2.263579499981451" />
+      <entry key="M10" value="4.303272963181585" />
+      <entry key="M15" value="6.260215469140738" />
+      <entry key="M30" value="10.788694987139385" />
+      <entry key="H1" value="16.565168583002233" />
+      <entry key="H2" value="24.89147977652058" />
+      <entry key="H4" value="34.564994990913064" />
+      <entry key="D1" value="49.69794133913942" />
+      <entry key="W1" value="53.352073274802414" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="9.844247633153133E-10" />
-      <entry key="MS500" value="0.016004548239681924" />
-      <entry key="S2" value="0.4742366958559254" />
-      <entry key="S5" value="1.092722524289882" />
-      <entry key="S10" value="1.5400692887261815" />
-      <entry key="S30" value="2.456295855444008" />
-      <entry key="S60" value="3.4831478996796728" />
-      <entry key="M2" value="5.549575930000521" />
-      <entry key="M5" value="11.115701053575382" />
-      <entry key="M10" value="18.909472273020214" />
-      <entry key="M15" value="25.4136186219009" />
-      <entry key="M30" value="39.139318269790884" />
-      <entry key="H1" value="60.413277409470844" />
-      <entry key="H2" value="99.96026853881081" />
-      <entry key="H4" value="148.9755973109069" />
-      <entry key="D1" value="226.1487163916872" />
-      <entry key="W1" value="244.71239457910312" />
+      <entry key="MS100" value="1.7626189176818096E-4" />
+      <entry key="MS500" value="0.19895016533404777" />
+      <entry key="S2" value="1.2856496940429807" />
+      <entry key="S5" value="2.3189967682419916" />
+      <entry key="S10" value="3.1669325141611533" />
+      <entry key="S30" value="4.207666193164669" />
+      <entry key="S60" value="4.594512856988444" />
+      <entry key="M2" value="5.204523322483678" />
+      <entry key="M5" value="8.988870995741676" />
+      <entry key="M10" value="16.624776867909784" />
+      <entry key="M15" value="23.596350425282598" />
+      <entry key="M30" value="39.06111254600995" />
+      <entry key="H1" value="61.99337449417448" />
+      <entry key="H2" value="102.59702619997233" />
+      <entry key="H4" value="152.95953199934985" />
+      <entry key="D1" value="233.12729160665032" />
+      <entry key="W1" value="252.55433311172257" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -101,6 +101,8 @@
     "JUnit.StockTest$ConstructorTests.executor": "Run",
     "JUnit.StockTest$ConstructorTests.rejectsNonPositiveCount.executor": "Run",
     "JUnit.StockTest$Reserve_BasicFunctionalityTests.executor": "Run",
+    "JUnit.StockTest$Reserve_ConcurrencyTests.concurrentReservationsNeverExceedStock.executor": "Run",
+    "JUnit.StockTest$Reserve_ConcurrencyTests.executor": "Run",
     "JUnit.StockTest$Reserve_IdempotencyTests.executor": "Run",
     "JUnit.StockTest$Reserve_ValidationTests.executor": "Run",
     "JUnit.StockTest$Reserve_ValidationTests.rejectsBlankRequestId.executor": "Run",
@@ -137,7 +139,7 @@
       <recent name="org.example.warehouse_reservation.take1" />
     </key>
   </component>
-  <component name="RunManager" selected="JUnit.StockTest$Reserve_IdempotencyTests">
+  <component name="RunManager" selected="JUnit.StockTest$Reserve_ConcurrencyTests.concurrentReservationsNeverExceedStock">
     <configuration name="StockTest$Reserve_BasicFunctionalityTests" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="javasamples" />
       <extension name="coverage">
@@ -153,6 +155,37 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="StockTest$Reserve_ConcurrencyTests" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="javasamples" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.warehouse_reservation.take1.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example.warehouse_reservation.take1.StockTest" />
+      <option name="MAIN_CLASS_NAME" value="org.example.warehouse_reservation.take1.StockTest$Reserve_ConcurrencyTests" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="StockTest$Reserve_ConcurrencyTests.concurrentReservationsNeverExceedStock" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="javasamples" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.warehouse_reservation.take1.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example.warehouse_reservation.take1.StockTest" />
+      <option name="MAIN_CLASS_NAME" value="org.example.warehouse_reservation.take1.StockTest$Reserve_ConcurrencyTests" />
+      <option name="METHOD_NAME" value="concurrentReservationsNeverExceedStock" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="StockTest$Reserve_IdempotencyTests" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="javasamples" />
       <extension name="coverage">
@@ -164,38 +197,6 @@
       <option name="PACKAGE_NAME" value="org.example.warehouse_reservation.take1.StockTest" />
       <option name="MAIN_CLASS_NAME" value="org.example.warehouse_reservation.take1.StockTest$Reserve_IdempotencyTests" />
       <option name="TEST_OBJECT" value="class" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="StockTest$Reserve_ValidationTests.rejectsBlankRequestId" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="javasamples" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="org.example.warehouse_reservation.take1.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="org.example.warehouse_reservation.take1.StockTest" />
-      <option name="MAIN_CLASS_NAME" value="org.example.warehouse_reservation.take1.StockTest$Reserve_ValidationTests" />
-      <option name="METHOD_NAME" value="rejectsBlankRequestId" />
-      <option name="TEST_OBJECT" value="method" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="StockTest$Reserve_ValidationTests.rejectsNonPositiveCountQuantity" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="javasamples" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="org.example.warehouse_reservation.take1.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="org.example.warehouse_reservation.take1.StockTest" />
-      <option name="MAIN_CLASS_NAME" value="org.example.warehouse_reservation.take1.StockTest$Reserve_ValidationTests" />
-      <option name="METHOD_NAME" value="rejectsNonPositiveCountQuantity" />
-      <option name="TEST_OBJECT" value="method" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -217,11 +218,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="JUnit.StockTest$Reserve_ConcurrencyTests.concurrentReservationsNeverExceedStock" />
+        <item itemvalue="JUnit.StockTest$Reserve_ConcurrencyTests" />
         <item itemvalue="JUnit.StockTest$Reserve_IdempotencyTests" />
         <item itemvalue="JUnit.StockTest$Reserve_BasicFunctionalityTests" />
         <item itemvalue="JUnit.StockTest" />
-        <item itemvalue="JUnit.StockTest$Reserve_ValidationTests.rejectsNonPositiveCountQuantity" />
-        <item itemvalue="JUnit.StockTest$Reserve_ValidationTests.rejectsBlankRequestId" />
       </list>
     </recent_temporary>
   </component>
