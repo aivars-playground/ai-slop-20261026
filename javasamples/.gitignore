@@ -6,13 +6,6 @@ target/
 
 # Ignore all .idea contents by default
 .idea/*
-# Whitelist shared project settings
-!.idea/vcs.xml
-!.idea/codeStyles/
-!.idea/inspectionProfiles/
-!.idea/runConfigurations/
-!.idea/misc.xml
-!.idea/encodings.xml
 
 ### Eclipse ###
 .apt_generated
