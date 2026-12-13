@@ -12,8 +12,7 @@ public class Counter {
                 heterogram = heterogram.substring(firstOccurance+1);
             }
             heterogram = heterogram + currentChar;
-            int currentLengthOfSubstring = heterogram.length();
-            if (currentLengthOfSubstring > maxLength) {maxLength = currentLengthOfSubstring;}
+            maxLength = Math.max(maxLength, heterogram.length());
         }
 
         return maxLength;
