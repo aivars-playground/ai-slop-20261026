@@ -9,6 +9,7 @@ import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.CountDownLatch;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
+import java.util.concurrent.atomic.AtomicInteger;
 import java.util.function.Function;
 
 import static java.util.concurrent.TimeUnit.SECONDS;
@@ -115,13 +116,40 @@ class RateLimiterTest {
 
         assertThat(successes)
                 .hasSize(threadCount)
-                .containsValue(maxRequests);
+                .allSatisfy((key, val) -> assertThat(val).isEqualTo(maxRequests));
 
         assertThat(failures)
                 .hasSize(threadCount)
-                .containsValue(maxRequests * 9);
-
+                .allSatisfy((key, val) -> assertThat(val).isEqualTo(maxRequests * 9));
     }
 
+    @Test
+    void concurrent_same_user_respects_limit() throws InterruptedException {
+        int threadCount = 10;
+        int callsPerThread = 10;
+        String userId = "shared";
+        AtomicInteger allowed = new AtomicInteger(0);
+
+        CountDownLatch start = new CountDownLatch(1);
+        CountDownLatch end = new CountDownLatch(threadCount);
+        ExecutorService pool = Executors.newFixedThreadPool(threadCount);
+
+        for (int i = 0; i < threadCount; i++) {
+            pool.execute(() -> {
+                try { start.await(); } catch (InterruptedException e) { Thread.currentThread().interrupt(); return; }
+                for (int j = 0; j < callsPerThread; j++) {
+                    if (rateLimiter.isAllowed(userId)) allowed.incrementAndGet();
+                }
+                end.countDown();
+            });
+        }
+
+        start.countDown();
+        end.await(3, SECONDS);
+        pool.shutdown();
+        pool.awaitTermination(5, SECONDS);
+
+        assertThat(allowed.get()).isEqualTo(maxRequests); // exactly 5, not more
+    }
 
 }

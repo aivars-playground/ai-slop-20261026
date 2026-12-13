@@ -24,7 +24,12 @@ public class RateLimiter {
             Deque<Long> current = requests.get(userId);
             while (!current.isEmpty() && current.peekFirst() <= cutoff)
                 current.pollFirst();
-            return current.size() < maxRequests && current.offerLast(now);
+            if (current.size() < maxRequests) {
+                current.offerLast(now);
+                return true;
+            } else {
+                return  false;
+            }
         }
     }
 }
