@@ -33,6 +33,7 @@ public class BoundedQueue<T> {
             T item = items[offset];
             offset = (offset+1)%items.length;
             size--;
+            lock.notifyAll();
             return item;
         }
     }
