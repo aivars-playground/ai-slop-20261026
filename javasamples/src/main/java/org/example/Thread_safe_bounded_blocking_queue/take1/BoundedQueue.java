@@ -1,7 +1,5 @@
 package org.example.Thread_safe_bounded_blocking_queue.take1;
 
-import java.util.concurrent.ThreadLocalRandom;
-
 public class BoundedQueue<T> {
     private final T[] items;
     private int offset, size;
