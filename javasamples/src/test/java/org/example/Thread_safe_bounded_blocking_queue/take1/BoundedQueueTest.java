@@ -162,4 +162,21 @@ class BoundedQueueTest {
         assertThat(queue.size()).isEqualTo(0);
     }
 
+    @Test
+    void WrapsAndReusesArrayMultipleItems() throws InterruptedException {
+        BoundedQueue<Integer> queue = new BoundedQueue<>(3);
+        queue.put(1);
+        queue.put(2);
+        queue.put(3);
+        assertThat(queue.take()).isEqualTo(1);
+        assertThat(queue.take()).isEqualTo(2);
+        queue.put(4);
+        queue.put(5);
+        assertThat(queue.take()).isEqualTo(3);
+        queue.put(6);
+        assertThat(queue.take()).isEqualTo(4);
+        assertThat(queue.take()).isEqualTo(5);
+        assertThat(queue.take()).isEqualTo(6);
+    }
+
 }
