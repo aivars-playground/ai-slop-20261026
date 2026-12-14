@@ -14,20 +14,24 @@ public class BoundedQueue<T> {
     // Blocks if queue is full
     public void put(T item) throws InterruptedException {
         synchronized (lock) {
-            if (size == items.length) throw new IllegalStateException("queue is full");
+            while (size == items.length) {
+                lock.wait();
+            }
             int location = (offset + size) % items.length;
             items[location] = item;
             size++;
+            lock.notifyAll();
         }
     }
 
     // Blocks if queue is empty
     public T take() throws InterruptedException {
         synchronized (lock) {
-            if (size == 0) throw new IllegalStateException("queue is empty");
-            var location = offset % items.length;
-            T item = items[location];
-            offset = location + 1;
+            while (size == 0) {
+                lock.wait();
+            }
+            T item = items[offset];
+            offset = (offset+1)%items.length;
             size--;
             return item;
         }
