@@ -11,7 +11,7 @@ public class BoundedQueue<T> {
     // Blocks if queue is full
     public void put(T item) throws InterruptedException {
         if (size == items.length) throw new IllegalStateException("queue is full");
-        int location = offset + size;
+        int location = (offset + size) % items.length;
         items[location] = item;
         size++;
     }
@@ -19,8 +19,9 @@ public class BoundedQueue<T> {
     // Blocks if queue is empty
     public T take() throws InterruptedException {
         if (size == 0) throw new IllegalStateException("queue is empty");
-        T item = items[offset];
-        offset++;
+        var location = offset % items.length;
+        T item = items[location];
+        offset = location + 1;
         size--;
         return item;
     }
