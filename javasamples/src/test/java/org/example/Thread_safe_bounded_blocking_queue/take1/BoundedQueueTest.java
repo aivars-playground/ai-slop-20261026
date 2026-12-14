@@ -3,7 +3,16 @@ package org.example.Thread_safe_bounded_blocking_queue.take1;
 import org.junit.jupiter.api.Test;
 
 import java.time.Instant;
+import java.util.Arrays;
+import java.util.HashSet;
+import java.util.Set;
+import java.util.concurrent.CountDownLatch;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+import java.util.concurrent.atomic.AtomicInteger;
+import java.util.function.Function;
 
+import static java.util.concurrent.TimeUnit.SECONDS;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 import static org.assertj.core.api.AssertionsForClassTypes.assertThat;
 
@@ -177,6 +186,64 @@ class BoundedQueueTest {
         assertThat(queue.take()).isEqualTo(4);
         assertThat(queue.take()).isEqualTo(5);
         assertThat(queue.take()).isEqualTo(6);
+    }
+
+    @Test
+    void concurrebcyTest() throws InterruptedException {
+        int count = 1_000;
+        BoundedQueue<Integer> queue = new BoundedQueue<>(count);
+
+        AtomicInteger successes = new AtomicInteger();
+        AtomicInteger failures = new AtomicInteger();
+
+
+        CountDownLatch startLatch = new CountDownLatch(1);
+        CountDownLatch end = new CountDownLatch(count);
+
+        Function<Integer, Runnable> testTaskGenerator = id -> () -> {
+            try { startLatch.await(); } catch (InterruptedException e) {
+                System.out.println("-00--------------"+e.getMessage());
+                throw new RuntimeException(e);
+            }
+            try {
+                queue.put(id);
+                successes.incrementAndGet();
+            } catch (InterruptedException e) {
+                failures.incrementAndGet();
+                System.out.println("-11--------------"+e.getMessage());
+            } catch (Exception ex) {
+                System.out.println("-22--------------"+ex.getMessage());
+            }
+            end.countDown();
+        };
+
+        ExecutorService pool = Executors.newFixedThreadPool(count);
+        for (int i = 0; i < count; i++) {
+            pool.execute(testTaskGenerator.apply(i));
+        }
+
+        startLatch.countDown();
+        end.await(100, SECONDS);
+
+        pool.shutdown();
+        if (!pool.awaitTermination(100, SECONDS)) {
+            pool.shutdownNow();
+        }
+
+        assertThat(successes.get()).isEqualTo(count);
+        assertThat(failures.get()).isEqualTo(0);
+
+        Set<Integer> queuedItems = new HashSet<>();
+        while (true) {
+            try {
+                queuedItems.add(queue.take());
+            } catch (Exception e) {
+                break;
+            }
+        }
+        assertThat(queuedItems.size()).isEqualTo(count);
+
+
     }
 
 }
